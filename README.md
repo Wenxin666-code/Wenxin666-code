@@ -279,16 +279,16 @@
 
 - **2026.11**｜参与上海交通大学数学科学学院的数学支教活动，为五年级学生讲授《球类运动里的容斥原理》。
 
-<details>
-<summary>查看课堂照片</summary>
+  <details>
+  <summary>查看课堂照片</summary>
 
-<blockquote>
+  <blockquote>
 
-<img src="assets/student-work/elementary-school-math-outreach.jpg" alt="实验小学数学交流课堂，张艺严结合板书和课件讲解容斥原理" width="720">
+  <img src="assets/student-work/elementary-school-math-outreach.jpg" alt="实验小学数学交流课堂，张艺严结合板书和课件讲解容斥原理" width="720">
 
-</blockquote>
+  </blockquote>
 
-</details>
+  </details>
 
 - **2026.07｜社会实践小组长**：在“探微绿境寻幽萃·数智申城绘锦图”社会实践活动中担任小组长。
 - **2025.09｜新生代表发言**：出席上海交通大学湖北校友会迎新送新会，作为新生代表发言。  
