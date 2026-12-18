@@ -351,6 +351,8 @@
 
 [查看学校官方报道及参赛名单](https://news.sjtu.edu.cn/zhxw/20261105/227287.html)
 
+<img src="assets/honors/shooting-team-certificate.png" alt="张艺严代表上海交通大学获上海市第十八届运动会高校组男子光电精准射击团体（手枪）第四名证书" width="520">
+
 <img src="assets/honors/shooting-team-results.png" alt="上海市第十八届运动会男子光电精准射击手枪团体成绩表，上海交通大学第四名" width="660">
 
 代表队合影（来源：上海交通大学新闻学术网，照片不标注个人位置）：
